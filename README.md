@@ -9,9 +9,9 @@ Outside of coursework and internships I keep a homelab I tinker with when I have
 ### what I work with
 `Python` · `Docker` · `Java` · `C/C++` · `SQL` · `Linux` · `Azure` · `TensorFlow` / `PyTorch`
 
-### stats
+### my git bonsai
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rohitp30&custom_title=Rohit%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=rohitp30&custom_title=Rohit%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=dark_github)
+<img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 
 ### say hi!
 
